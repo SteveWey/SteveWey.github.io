@@ -1,6 +1,6 @@
 ---
 title: "半导体基础知识"
-description: ""
+description: "本征半导体相关知识"
 kind: "study"
 date: 2026-11-28
 updated: 2026-12-1

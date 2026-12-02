@@ -1,6 +1,6 @@
 ---
 title: "半导体元器件"
-description: ""
+description: "二极管、晶体三极管及场效应管"
 kind: "study"
 date: 2026-12-1
 updated: 2026-12-1

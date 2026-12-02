@@ -4,7 +4,7 @@ description: "I2C 的硬件电路、时序、指定地址读写，以及 STM32 �
 kind: "tech"
 date: 2026-11-14
 updated: 2026-11-14
-tags: ["嵌入式", "I2C", "STM32"]
+tags: ["硬件","嵌入式", "I2C", "STM32"]
 status: "已整理"
 draft: false
 ---

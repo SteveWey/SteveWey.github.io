@@ -13,10 +13,10 @@ export const threads: Thread[] = [
     tag: "Godot Engine",
   },
   {
-    id: "programming",
-    title: "编程",
+    id: "hardware",
+    title: "硬件电路",
     description: "",
-    tag: "编程",
+    tag: "硬件",
   },
   {
     id: "embedded",

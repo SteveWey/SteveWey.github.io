@@ -4,7 +4,7 @@ description: "SSD1306 OLED 的接口、控制命令、显存结构和页寻址�
 kind: "tech"
 date: 2026-11-14
 updated: 2026-11-15
-tags: ["嵌入式", "OLED", "SSD1306"]
+tags: ["硬件","嵌入式", "OLED", "SSD1306"]
 status: "已整理"
 draft: false
 ---
