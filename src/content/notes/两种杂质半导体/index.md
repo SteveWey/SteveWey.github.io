@@ -3,7 +3,7 @@ title: "两种杂质半导体和PN结"
 description: ""
 kind: "study"
 date: 2026-11-29
-updated: 2026-12-1
+updated: 2026-12-2
 tags: ["硬件","电子电路","模拟电子技术","半导体"]
 status: "待补全"
 draft: false
